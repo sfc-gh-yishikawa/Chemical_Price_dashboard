@@ -1,0 +1,23 @@
+definition_version: "2"
+
+entities:
+  CHEMICALS_PRICING_REACT:
+    type: snowflake-app
+    identifier:
+      name: CHEMICALS_PRICING_REACT
+      database: MFG
+      schema: SUMMIT2026
+    artifacts:
+      - src: ./*
+        dest: ./
+        ignore:
+          - node_modules
+          - .env*
+          - __pycache__
+          - "*.pyc"
+          - .next
+          - .git
+          - snowflake.log
+
+    query_warehouse: compute_wh
+    code_workspace: MFG.SUMMIT2026.SNOWFLAKE_APPS

@@ -1,0 +1,7 @@
+run:
+  command: ["node", ".next/standalone/server.js"]
+
+profile:
+  label: "Margin Command - 化学品価格最適化"
+  description: "化学品の価格最適化、マージン分析、市場インテリジェンスを提供するダッシュボード"
+  icon: icon.svg
